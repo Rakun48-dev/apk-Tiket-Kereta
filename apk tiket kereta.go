@@ -165,7 +165,7 @@ func main() {
 
 	if periode == 1 {
 		nperiode = "Weekday"
-		harga = harga * 1
+		harga = harga 
 	} else {
 		nperiode = "Weekend / Liburan"
 		harga = harga * 1.2
@@ -178,7 +178,7 @@ func main() {
 	} else if usia >= 3 && usia <= 10 {
 		harga = harga * 0.9
 	} else {
-		harga = harga * 1
+		harga = harga 
 	}
 
 
