@@ -76,7 +76,7 @@ func main() {
 		} else if tujuan == 3 {
 			ntujuan = "Yogyakarta"
 			harga = 250
-		} else if tujuan == 4 {
+		} else {
 			ntujuan = "Surabaya"
 			harga = 350
 		}
@@ -88,7 +88,7 @@ func main() {
 		} else if tujuan == 3 {
 			ntujuan = "Yogyakarta"
 			harga = 150
-		} else tujuan == 4 {
+		} else {
 			ntujuan = "Surabaya"
 			harga = 250
 		}
@@ -100,7 +100,7 @@ func main() {
 		} else if tujuan == 2 {
 			ntujuan = "Bandung"
 			harga = 150
-		} else tujuan == 4 {
+		} else {
 			ntujuan = "Surabaya"
 			harga = 200
 		}
@@ -112,7 +112,7 @@ func main() {
 		} else if tujuan == 2 {
 			ntujuan = "Bandung"
 			harga = 250
-		} else tujuan == 3 {
+		} else {
 			ntujuan = "Yogyakarta"
 			harga = 100
 		}
